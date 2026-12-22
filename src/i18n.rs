@@ -483,9 +483,7 @@ mod tests {
             assert!(!s.is_empty());
         }
         assert_eq!(Language::Chinese.text("Loaded:"), "已加载：");
-        assert_eq!(
-            Language::English.message("已加载： /tmp/sav.dat"),
-            "Loaded: /tmp/sav.dat"
-        );
+        let zh = "已加载： /tmp/sav.dat";
+        assert_eq!(Language::English.message(zh), "Loaded: /tmp/sav.dat");
     }
 }

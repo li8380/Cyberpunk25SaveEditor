@@ -12,10 +12,13 @@ pub struct WeaponBrowser {
     textures: HashMap<String, TextureHandle>,
 }
 fn text<'a>(lang: Language, ru: &'a str, en: &'a str) -> &'a str {
-    if lang == Language::Russian {
-        ru
-    } else {
-        en
+    match lang {
+        Language::Russian => ru,
+        Language::English => en,
+        Language::Chinese => {
+            let zh = lang.text(ru);
+            if zh == ru { en } else { zh }
+        }
     }
 }
 fn kind_label(kind: &str, lang: Language) -> &str {

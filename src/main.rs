@@ -368,10 +368,10 @@ impl App {
                             }
                         }
                         egui::ComboBox::from_id_salt("language")
-                            .width(110.)
+                            .width(120.)
                             .selected_text(self.language.label())
                             .show_ui(ui, |ui| {
-                                for language in [Language::Russian, Language::English] {
+                                for language in [Language::Russian, Language::English, Language::Chinese] {
                                     ui.selectable_value(
                                         &mut self.language,
                                         language,
@@ -1436,6 +1436,7 @@ fn main() -> Result<()> {
         "Night City",
         options,
         Box::new(move |cc| {
+            cc.egui_ctx.set_fonts(font_zh_cn());
             let mut visuals = egui::Visuals::dark();
             visuals.panel_fill = BG;
             visuals.window_fill = Color32::from_rgb(18, 25, 37);
@@ -1581,4 +1582,30 @@ mod body_change_tests {
         assert!(app.save.as_ref().unwrap().data == original.data);
         assert!(app.undo.is_empty());
     }
+}
+
+/// Inject a CJK-capable font into egui (default Ubuntu-Light has no Chinese glyphs).
+fn font_zh_cn() -> egui::FontDefinitions {
+    use std::sync::Arc;
+
+    let mut fonts = egui::FontDefinitions::default();
+    let candidates = [
+        std::path::PathBuf::from(r"C:\Windows\Fonts\simhei.ttf"),
+        std::path::PathBuf::from("assets/NotoSansSC-Regular.ttf"),
+        std::path::PathBuf::from(r"C:\Windows\Fonts\msyh.ttc"),
+    ];
+    if let Some(path) = candidates.iter().find(|p| p.exists()) {
+        if let Ok(bytes) = std::fs::read(path) {
+            fonts.font_data.insert(
+                "zh_cn".to_owned(),
+                Arc::new(egui::FontData::from_owned(bytes)),
+            );
+            for family in [egui::FontFamily::Proportional, egui::FontFamily::Monospace] {
+                if let Some(list) = fonts.families.get_mut(&family) {
+                    list.insert(0, "zh_cn".to_owned());
+                }
+            }
+        }
+    }
+    fonts
 }

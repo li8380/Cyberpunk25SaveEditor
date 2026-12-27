@@ -244,165 +244,165 @@ const MESSAGES:&[(&str,&str)]=&[
     ("Есть квестовая привязка. Поведение при дальнейшем прохождении нужно проверить в игре.", "Has a quest binding. Behavior during later quest progression needs in-game testing."),
 ];
 pub const ZH_MESSAGES: &[&str] = &[
-    "传奇武器",                                                                 // 1 Iconic weapons
-    "武器已添加（测试功能）",                                                     // 2 Weapon added (experimental feature)
-    "全部物品",                                                                 // 3 All items
-    "远程武器",                                                                 // 4 Ranged weapons
-    "近战武器",                                                                 // 5 Melee weapons
-    "武器配件与改装件",                                                           // 6 Weapon mods and attachments
-    "弹药",                                                                     // 7 Ammunition
-    "义体",                                                                     // 8 Cyberware
-    "服装",                                                                     // 9 Clothing
-    "消耗品",                                                                   // 10 Consumables
-    "组件与制作规范",                                                             // 11 Components and crafting specs
-    "快速破解",                                                                 // 12 Quickhacks
-    "杂物",                                                                     // 13 Junk
-    "其他",                                                                     // 14 Other
-    "未知",                                                                     // 15 Unknown
-    "仅传奇",                                                                   // 16 Iconic only
-    "仅任务物品",                                                               // 17 Quest items only
-    "传奇",                                                                     // 18 Iconic
-    "名称或 ID",                                                                // 19 Name or ID
-    "重置筛选",                                                                 // 20 Reset filters
-    "没有符合筛选条件的物品",                                                     // 21 No items match the filters
-    "物品 / ID",                                                                // 22 Item / ID
-    "游戏上限：",                                                               // 23 Game limit:
-    "该等级超出游戏标准上限，仅可配合提高对应上限的模组使用。",                        // 24 This level exceeds the standard game limit...
-    "重置义体外观？",                                                             // 25 Reset cyberware cosmetics?
-    "所选义体外观在另一副身体上没有已验证的对应方案。可选择使用默认外观继续。当前颜色、品牌及其他义体外观设置将被重置，已安装义体及其属性会保留，此操作可撤销。", // 26 长提示
-    "取消",                                                                     // 27 Cancel
-    "更换体型并重置外观",                                                         // 28 Change body and reset cosmetics
-    "体型已更改，义体外观已重置",                                                   // 29 Body changed; cyberware cosmetics reset
-    "关于我们",                                                                 // 30 About us
-    "我是来自塞浦路斯利马索尔的开发者，主要用 PHP 和 Go 开发网络服务与工具，并参与开源项目，业余时间做音乐。", // 31 作者自述
-    "我的项目",                                                                 // 32 My projects
-    "提供日常事务工具的门户站。",                                                   // 33 A portal with services for everyday tasks.
-    "我的开源项目。",                                                             // 34 My open-source projects.
-    "我的音乐",                                                                 // 35 My music
-    "致谢与许可",                                                               // 36 Credits and license
-    "修复义肢外观",                                                             // 37 Repair cyberarm appearance
-    "义肢外观已修复",                                                           // 38 Cyberarm appearance repaired
-    "所有更改已保存",                                                           // 39 All changes saved
-    "请先保存更改再继续。",                                                       // 40 Save your changes before continuing.
-    "保存角色预设",                                                             // 41 Save character preset
-    "加载角色预设",                                                             // 42 Load character preset
-    "角色预设已保存",                                                           // 43 Character preset saved
-    "角色预设已加载",                                                           // 44 Character preset loaded
-    "通过按钮保存和加载预设。加载预设将恢复体型、声音及全部外观设置。",                   // 45 预设说明
-    "替换存档",                                                                 // 46 Replace save
-    "替换存档（备份至 old 目录）",                                                 // 47 Replace save (backup in old)
-    "存档已替换。备份位置：",                                                     // 48 Save replaced. Backup:
-    "角色",                                                                     // 49 Player
-    "背包",                                                                     // 50 Inventory
-    "外观",                                                                     // 51 Appearance
-    "体型",                                                                     // 52 Body type
-    "声音类型",                                                                 // 53 Voice type
-    "男性",                                                                     // 54 Male
-    "女性",                                                                     // 55 Female
-    "阳刚",                                                                     // 56 Masculine
-    "柔美",                                                                     // 57 Feminine
-    "体型已更新，外观已重置为默认预设",                                               // 58 Body type updated; appearance reset...
-    "声音类型已更新",                                                             // 59 Voice type updated
-    "更换体型会将外观重置为所选体型的默认预设，声音可独立选择，更改可撤销。",                 // 60 换体型提示
-    "车库",                                                                     // 61 Garage
-    "任务标记",                                                                 // 62 Quest facts
-    "存档信息",                                                                 // 63 Save information
-    "选择 sav.dat 或打开示例存档",                                                 // 64 Select sav.dat or open the example save
-    "选择新存档副本的存放目录",                                                     // 65 Choose a folder for the new save copy
-    "导出副本",                                                                 // 66 Export copy
-    "打开 sav.dat",                                                             // 67 Open sav.dat
-    " 存档编辑器",                                                              // 68 SAVE EDITOR
-    "保存",                                                                     // 69 Save
-    "存在未导出的更改",                                                           // 70 Unexported changes
-    "原始文件未修改",                                                           // 71 Original file unchanged
-    "导出并校验",                                                               // 72 Export with verification
-    "按你的玩法打造 V。",                                                         // 73 Build V around your play style.
-    "属性",                                                                     // 74 ATTRIBUTES
-    "等级与技能",                                                               // 75 LEVEL AND SKILLS
-    "发展点数",                                                                 // 76 DEVELOPMENT POINTS
-    "角色属性已更新",                                                           // 77 Player stat updated
-    "属性已与 StatsSystem 2.5 修正器同步。",                                       // 78 Stats are synchronized...
-    "搜索",                                                                     // 79 Search
-    "余额已更新",                                                               // 80 Balance updated
-    "添加资源",                                                                 // 81 Add resource
-    "资源已添加",                                                               // 82 Resource added
-    "添加金钱、制作组件和弹药。未知物品以 TDBID 显示。",                             // 83 添加资源说明
-    "物品 / TDBID",                                                             // 84 Item / TDBID
-    "数量",                                                                     // 85 Quantity
-    "任务物品",                                                                 // 86 Quest item
-    "唯一",                                                                     // 87 Unique
-    "数量已更新",                                                               // 88 Quantity updated
-    "物品标记已更新",                                                           // 89 Item flag updated
-    "隐藏结局",                                                                 // 90 Secret ending
-    "已设置 sq032_johnny_friend = 1",                                            // 91 Set sq032_johnny_friend = 1
-    "恋爱选项",                                                                 // 92 Romance options
-    "已设置可攻略标记",                                                           // 93 Romanceable flags set
-    "预设仅更改可攻略标记，后续剧情仍取决于任务进度。",                                 // 94 预设说明
-    "新标记名称",                                                               // 95 New fact name
-    "设置标记",                                                                 // 96 Set fact
-    "标记已设置",                                                               // 97 Fact set
-    "标记数值已更新",                                                           // 98 Fact value updated
-    "V 的召唤载具列表中的汽车与摩托车。",                                          // 99 载具说明
-    "载具列表已更新",                                                           // 100 Vehicle list updated
-    "高级编辑 V 的外观条目。",                                                     // 101 外观高级编辑说明
-    "请使用有效的游戏资源名称，本工具不含 3D 模型预览。",                              // 102 Use valid game resource names...
-    "定义 / 变形目标：",                                                         // 103 Definition / morph target:
-    "应用",                                                                     // 104 Apply
-    "外观已更新",                                                               // 105 Appearance updated
-    "编辑",                                                                     // 106 Edit
-    "兼容性已基于提供的 macOS 2.5 存档验证，导出副本能否在游戏内加载需另行确认。",            // 107 兼容性说明
-    "校验写入与回读",                                                           // 108 Verify write and read-back
-    "写入的副本已通过结构校验",                                                     // 109 Written copy passed structural verification
-    "导出标记为 JSON",                                                          // 110 Export facts as JSON
-    "标记已导出",                                                               // 111 Facts exported
-    "关于",                                                                     // 112 ABOUT
-    "由 Sergei Peshalov 开发",                                                  // 113 Developed by Sergei Peshalov
-    "原生 egui 界面，Rust 编写，支持 LZ4 与 REDengine 格式。",                     // 114 Native egui interface...
-    "CyberCAT-SimpleGUI · 参考项目",                                             // 115 CyberCAT-SimpleGUI · reference project
-    "WolvenKit · 格式研究",                                                     // 116 WolvenKit · format research
-    "本项目采用 GPL-3.0-only 许可，CyberCAT 词典按 MIT 许可使用。",                   // 117 GPL-3.0-only...
-    "重做",                                                                     // 118 Redo
-    "撤销",                                                                     // 119 Undo
-    "你的下一套配装从这里开始",                                                     // 120 YOUR NEXT BUILD STARTS HERE
-    "夜之城，由你定规矩。",                                                       // 121 Night City. Your rules.
-    "打开《赛博朋克 2077》2.5 版本的存档。",                                       // 122 Open a Cyberpunk 2077 version 2.5 save.
-    "角色属性、资源、载具、外观与任务标记。",                                         // 123 Player stats, resources...
-    "打开示例存档",                                                             // 124 Open saveExample
-    "部分功能暂不可用",                                                           // 125 Some sections are unavailable
-    "更改尚未导出",                                                             // 126 Changes have not been exported
-    "导出副本以保存所做更改。",                                                     // 127 Export a copy to save your changes.
-    "留在当前页面",                                                             // 128 Stay
-    "放弃更改",                                                                 // 129 Discard changes
-    "肉体",                                                                     // 130 Body
-    "反应",                                                                     // 131 Reflexes
-    "技术能力",                                                                 // 132 Technical Ability
-    "智力",                                                                     // 133 Intelligence
-    "镇定",                                                                     // 134 Cool
-    "等级",                                                                     // 135 Level
-    "街头声望",                                                                 // 136 Street Cred
-    "猎头",                                                                     // 137 Headhunter
-    "网络黑客",                                                                 // 138 Netrunner
-    "忍者",                                                                     // 139 Shinobi
-    "独狼",                                                                     // 140 Solo
-    "工程师",                                                                   // 141 Engineer
-    "属性点",                                                                   // 142 Attribute points
-    "专长点",                                                                   // 143 Perk points
-    "发展点数（次要）",                                                           // 144 Development points (Secondary)
-    "遗物点数",                                                                 // 145 Relic points
-    "V 的背包",                                                                 // 146 V's inventory
-    "储物柜",                                                                   // 147 Stash
-    "已加载：",                                                                 // 148 Loaded:
-    "副本已保存：",                                                             // 149 Copy saved:
-    "小时（夜之城）",                                                            // 150 hours in Night City
-    "件物品",                                                                   // 151 items
-    "条标记",                                                                   // 152 facts
-    "个节点",                                                                   // 153 nodes
-    "MB（磁盘占用）",                                                            // 154 MB on disk
-    "MB（解压后）",                                                              // 155 MB unpacked
-    "容器",                                                                     // 156 Container
-    "存档版本：",                                                               // 157 Save version:
-    "游戏版本：",                                                               // 158 Game version:
-    "错误",                                                                     // 159 Error
+    "传奇武器",
+    "武器已添加（测试功能）",
+    "全部物品",
+    "远程武器",
+    "近战武器",
+    "武器配件与改装件",
+    "弹药",
+    "义体",
+    "服装",
+    "消耗品",
+    "组件与制作规范",
+    "快速破解",
+    "杂物",
+    "其他",
+    "未知",
+    "仅传奇",
+    "仅任务物品",
+    "传奇",
+    "名称或 ID",
+    "重置筛选",
+    "没有符合筛选条件的物品",
+    "物品 / ID",
+    "游戏上限：",
+    "该等级超出游戏标准上限，仅可配合提高对应上限的模组使用。",
+    "重置义体外观？",
+    "所选义体外观在另一副身体上没有已验证的对应方案。可选择使用默认外观继续。当前颜色、品牌及其他义体外观设置将被重置，已安装义体及其属性会保留，此操作可撤销。",
+    "取消",
+    "更换体型并重置外观",
+    "体型已更改，义体外观已重置",
+    "关于我们",
+    "我是来自塞浦路斯利马索尔的开发者，主要用 PHP 和 Go 开发网络服务与工具，并参与开源项目，业余时间做音乐。",
+    "我的项目",
+    "提供日常事务工具的门户站。",
+    "我的开源项目。",
+    "我的音乐",
+    "致谢与许可",
+    "修复义肢外观",
+    "义肢外观已修复",
+    "所有更改已保存",
+    "请先保存更改再继续。",
+    "保存角色预设",
+    "加载角色预设",
+    "角色预设已保存",
+    "角色预设已加载",
+    "通过按钮保存和加载预设。加载预设将恢复体型、声音及全部外观设置。",
+    "替换存档",
+    "替换存档（备份至 old 目录）",
+    "存档已替换。备份位置：",
+    "角色",
+    "背包",
+    "外观",
+    "体型",
+    "声音类型",
+    "男性",
+    "女性",
+    "阳刚",
+    "柔美",
+    "体型已更新，外观已重置为默认预设",
+    "声音类型已更新",
+    "更换体型会将外观重置为所选体型的默认预设，声音可独立选择，更改可撤销。",
+    "车库",
+    "任务标记",
+    "存档信息",
+    "选择 sav.dat 或打开示例存档",
+    "选择新存档副本的存放目录",
+    "导出副本",
+    "打开 sav.dat",
+    " 存档编辑器",
+    "保存",
+    "存在未导出的更改",
+    "原始文件未修改",
+    "导出并校验",
+    "按你的玩法打造 V。",
+    "属性",
+    "等级与技能",
+    "发展点数",
+    "角色属性已更新",
+    "属性已与 StatsSystem 2.5 修正器同步。",
+    "搜索",
+    "余额已更新",
+    "添加资源",
+    "资源已添加",
+    "添加金钱、制作组件和弹药。未知物品以 TDBID 显示。",
+    "物品 / TDBID",
+    "数量",
+    "任务物品",
+    "唯一",
+    "数量已更新",
+    "物品标记已更新",
+    "隐藏结局",
+    "已设置 sq032_johnny_friend = 1",
+    "恋爱选项",
+    "已设置可攻略标记",
+    "预设仅更改可攻略标记，后续剧情仍取决于任务进度。",
+    "新标记名称",
+    "设置标记",
+    "标记已设置",
+    "标记数值已更新",
+    "V 的召唤载具列表中的汽车与摩托车。",
+    "载具列表已更新",
+    "高级编辑 V 的外观条目。",
+    "请使用有效的游戏资源名称，本工具不含 3D 模型预览。",
+    "定义 / 变形目标：",
+    "应用",
+    "外观已更新",
+    "编辑",
+    "兼容性已基于提供的 macOS 2.5 存档验证，导出副本能否在游戏内加载需另行确认。",
+    "校验写入与回读",
+    "写入的副本已通过结构校验",
+    "导出标记为 JSON",
+    "标记已导出",
+    "关于",
+    "由 Sergei Peshalov 开发",
+    "原生 egui 界面，Rust 编写，支持 LZ4 与 REDengine 格式。",
+    "CyberCAT-SimpleGUI · 参考项目",
+    "WolvenKit · 格式研究",
+    "本项目采用 GPL-3.0-only 许可，CyberCAT 词典按 MIT 许可使用。",
+    "重做",
+    "撤销",
+    "你的下一套配装从这里开始",
+    "夜之城，由你定规矩。",
+    "打开《赛博朋克 2077》2.5 版本的存档。",
+    "角色属性、资源、载具、外观与任务标记。",
+    "打开示例存档",
+    "部分功能暂不可用",
+    "更改尚未导出",
+    "导出副本以保存所做更改。",
+    "留在当前页面",
+    "放弃更改",
+    "肉体",
+    "反应",
+    "技术能力",
+    "智力",
+    "镇定",
+    "等级",
+    "街头声望",
+    "猎头",
+    "网络黑客",
+    "忍者",
+    "独狼",
+    "工程师",
+    "属性点",
+    "专长点",
+    "发展点数（次要）",
+    "遗物点数",
+    "V 的背包",
+    "储物柜",
+    "已加载：",
+    "副本已保存：",
+    "小时（夜之城）",
+    "件物品",
+    "条标记",
+    "个节点",
+    "MB（磁盘占用）",
+    "MB（解压后）",
+    "容器",
+    "存档版本：",
+    "游戏版本：",
+    "错误",
     "手枪",
     "左轮手枪",
     "霰弹枪",

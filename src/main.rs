@@ -371,11 +371,9 @@ impl App {
                             .width(120.)
                             .selected_text(self.language.label())
                             .show_ui(ui, |ui| {
-                                for language in [
-                                    Language::Russian,
-                                    Language::English,
-                                    Language::Chinese,
-                                ] {
+                                for language in
+                                    [Language::Russian, Language::English, Language::Chinese]
+                                {
                                     ui.selectable_value(
                                         &mut self.language,
                                         language,

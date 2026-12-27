@@ -17,7 +17,11 @@ fn text<'a>(lang: Language, ru: &'a str, en: &'a str) -> &'a str {
         Language::English => en,
         Language::Chinese => {
             let zh = lang.text(ru);
-            if zh == ru { en } else { zh }
+            if zh == ru {
+                en
+            } else {
+                zh
+            }
         }
     }
 }

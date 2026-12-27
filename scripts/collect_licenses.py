@@ -12,4 +12,4 @@ for pkg in sorted(m['packages'],key=lambda x:x['name']):
  if pkg.get('license_file'):files.add(root/pkg['license_file'])
  for f in sorted(files):
   if f.is_file():parts.append('\n--- '+f.name+' ---\n'+f.read_text(errors='replace')+'\n')
-out=pathlib.Path(a.out);out.parent.mkdir(parents=True,exist_ok=True);out.write_text(''.join(parts));print(out)
+out=pathlib.Path(a.out);out.parent.mkdir(parents=True,exist_ok=True);out.write_text(''.join(parts),encoding='utf-8');print(out)

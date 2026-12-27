@@ -30,9 +30,6 @@ jobs:
         if: ${{ hashFiles('saveExample/sav.dat') != '' }}
         run: cargo test --locked --test real_save --test data_integrity
       - run: cargo build --release --locked --target ${{ matrix.target }}
-      # collect_licenses.py runs `cargo metadata --locked --offline`, which needs
-      # sources for every platform in Cargo.lock, not just the build target's.
-      - run: cargo fetch --locked
       - run: python scripts/collect_licenses.py
       - name: Package macOS app
         if: runner.os == 'macOS'

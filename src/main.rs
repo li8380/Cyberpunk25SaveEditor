@@ -1588,8 +1588,6 @@ mod body_change_tests {
 
 /// Inject a CJK-capable font into egui (default Ubuntu-Light has no Chinese glyphs).
 fn font_zh_cn() -> egui::FontDefinitions {
-    use std::sync::Arc;
-
     let mut fonts = egui::FontDefinitions::default();
     let candidates = [
         std::path::PathBuf::from(r"C:\Windows\Fonts\simhei.ttf"),
@@ -1598,10 +1596,9 @@ fn font_zh_cn() -> egui::FontDefinitions {
     ];
     if let Some(path) = candidates.iter().find(|p| p.exists()) {
         if let Ok(bytes) = std::fs::read(path) {
-            fonts.font_data.insert(
-                "zh_cn".to_owned(),
-                Arc::new(egui::FontData::from_owned(bytes)),
-            );
+            fonts
+                .font_data
+                .insert("zh_cn".to_owned(), egui::FontData::from_owned(bytes));
             for family in [egui::FontFamily::Proportional, egui::FontFamily::Monospace] {
                 if let Some(list) = fonts.families.get_mut(&family) {
                     list.insert(0, "zh_cn".to_owned());
